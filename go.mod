@@ -1,11 +1,11 @@
 module github.com/dal-go/dalgo2logs
 
-go 1.26.1
+go 1.27.0
 
 require (
 	cloud.google.com/go/auth v0.24.5
 	cloud.google.com/go/logging v1.21.1
-	github.com/dal-go/dalgo v0.102.6
+	github.com/dal-go/dalgo v0.104.1
 	github.com/dal-go/record v0.1.5
 	google.golang.org/api v0.317.0
 )
@@ -57,7 +57,7 @@ require (
 	github.com/RoaringBitmap/roaring/v2 v2.30.0 // indirect
 	github.com/bits-and-blooms/bitset v1.24.6 // indirect
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
-	github.com/dal-go/dalgo2openvaultdb v0.4.16
+	github.com/dal-go/dalgo2openvaultdb v0.4.22
 	github.com/felixge/httpsnoop v1.1.0 // indirect
 	github.com/go-logr/logr v1.4.4 // indirect
 	github.com/go-logr/stdr v1.2.2 // indirect
@@ -65,7 +65,7 @@ require (
 	github.com/googleapis/enterprise-certificate-proxy v0.3.25 // indirect
 	github.com/googleapis/gax-go/v2 v2.27.0 // indirect
 	github.com/mschoch/smat v0.2.0 // indirect
-	github.com/openvaultdb/openvaultdb-go v0.26.3
+	github.com/openvaultdb/openvaultdb-go v0.26.5
 	github.com/strongo/random v0.0.3 // indirect
 	go.opentelemetry.io/auto/sdk v1.2.1 // indirect
 	go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc v0.72.0 // indirect

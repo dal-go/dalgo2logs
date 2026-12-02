@@ -3,7 +3,6 @@ package cloudlogging
 import (
 	"bytes"
 	"context"
-	"encoding/json"
 	"errors"
 	"fmt"
 	"io"
@@ -17,6 +16,7 @@ import (
 	logpb "cloud.google.com/go/logging/apiv2/loggingpb"
 	"github.com/dal-go/dalgo/dal"
 	"github.com/dal-go/dalgo/dbschema"
+	json "github.com/dal-go/dalgo2logs/internal/jsoncompat"
 	"google.golang.org/api/iterator"
 	loggingv2 "google.golang.org/api/logging/v2"
 	"google.golang.org/api/option"
