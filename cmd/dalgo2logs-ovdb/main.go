@@ -2,7 +2,6 @@ package main
 
 import (
 	"context"
-	"encoding/json"
 	"errors"
 	"flag"
 	"fmt"
@@ -17,6 +16,8 @@ import (
 	"time"
 
 	"github.com/dal-go/dalgo2logs/ovdbserver"
+
+	json "github.com/dal-go/dalgo2logs/internal/jsoncompat"
 )
 
 type fileConfig struct {

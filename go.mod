@@ -1,6 +1,6 @@
 module github.com/dal-go/dalgo2logs
 
-go 1.26.1
+go 1.27.0
 
 require (
 	cloud.google.com/go/auth v0.24.4
