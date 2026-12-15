@@ -5,8 +5,8 @@ go 1.27.0
 require (
 	cloud.google.com/go/auth v0.24.6
 	cloud.google.com/go/logging v1.21.1
-	github.com/dal-go/dalgo v0.105.2
-	github.com/dal-go/dalgo2openvaultdb v0.4.25
+	github.com/dal-go/dalgo v0.105.3
+	github.com/dal-go/dalgo2openvaultdb v0.4.26
 	github.com/dal-go/record v0.1.6-0.20261201094123-a7001b3b931a
 	github.com/openvaultdb/openvaultdb-go v0.26.5
 	google.golang.org/api v0.318.0
