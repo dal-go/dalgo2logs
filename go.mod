@@ -3,14 +3,14 @@ module github.com/dal-go/dalgo2logs
 go 1.27.0
 
 require (
-	cloud.google.com/go/auth v0.24.6
-	cloud.google.com/go/logging v1.21.1
+	cloud.google.com/go/auth v0.24.8
+	cloud.google.com/go/logging v1.22.0
 	github.com/dal-go/dalgo v0.105.3
 	github.com/dal-go/dalgo2openvaultdb v0.4.26
 	github.com/dal-go/record v0.1.6-0.20261201094123-a7001b3b931a
 	github.com/openvaultdb/openvaultdb-go v0.26.5
-	google.golang.org/api v0.318.0
-	google.golang.org/genproto/googleapis/api v0.0.0-20261208174415-ec42e8b014cb
+	google.golang.org/api v0.319.0
+	google.golang.org/genproto/googleapis/api v0.0.0-20261214173527-5f09e1c32006
 )
 
 require (
@@ -66,16 +66,16 @@ require (
 	go.opentelemetry.io/otel/metric v1.48.0 // indirect
 	go.opentelemetry.io/otel/trace v1.48.0 // indirect
 	go.starlark.net v0.0.0-20260708150628-5395d018f003 // indirect
-	golang.org/x/crypto v0.60.0 // indirect
-	golang.org/x/net v0.64.0 // indirect
+	golang.org/x/crypto v0.61.0 // indirect
+	golang.org/x/net v0.65.0 // indirect
 	golang.org/x/oauth2 v0.38.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
-	golang.org/x/sys v0.50.0 // indirect
-	golang.org/x/text v0.44.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
+	golang.org/x/text v0.45.0 // indirect
 	golang.org/x/time v0.16.0 // indirect
 	google.golang.org/genproto v0.0.0-20261123191846-1e707ab9fbc2 // indirect
 	google.golang.org/genproto/googleapis/rpc v0.0.0-20261208174415-ec42e8b014cb // indirect
-	google.golang.org/grpc v1.85.0 // indirect
+	google.golang.org/grpc v1.86.0 // indirect
 	google.golang.org/protobuf v1.36.12 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 	modernc.org/libc v1.79.0 // indirect
