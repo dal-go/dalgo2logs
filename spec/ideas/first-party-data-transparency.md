@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/idea-specification
+format: https://specscore.org/idea-specification
 status: Draft
 ---
 
@@ -203,3 +203,6 @@ Design only: collections, authorization, consent, threat model, staged rollout a
 - Roll out first as internal opt-in, then workspace admin opt-in, then
   selected users. Gate each stage on authorization, redaction, revocation,
   export and audit tests. No production connector is implemented here.
+
+---
+*This document follows the https://specscore.org/idea-specification*
