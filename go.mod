@@ -5,8 +5,8 @@ go 1.27.0
 require (
 	cloud.google.com/go/auth v0.24.8
 	cloud.google.com/go/logging v1.22.0
-	github.com/dal-go/dalgo v0.105.3
-	github.com/dal-go/dalgo2openvaultdb v0.4.26
+	github.com/dal-go/dalgo v0.105.5
+	github.com/dal-go/dalgo2openvaultdb v0.4.27
 	github.com/dal-go/record v0.1.6-0.20261201094123-a7001b3b931a
 	github.com/openvaultdb/openvaultdb-go v0.26.5
 	google.golang.org/api v0.319.0
@@ -21,7 +21,7 @@ require (
 	cloud.google.com/go/iam v1.15.1 // indirect
 	cloud.google.com/go/longrunning v1.5.0 // indirect
 	filippo.io/edwards25519 v1.2.0 // indirect
-	github.com/RoaringBitmap/roaring/v2 v2.33.3 // indirect
+	github.com/RoaringBitmap/roaring/v2 v2.34.0 // indirect
 	github.com/bits-and-blooms/bitset v1.29.0 // indirect
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
 	github.com/dal-go/dalgo2firestore v0.10.3 // indirect
